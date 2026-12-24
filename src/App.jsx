@@ -54,9 +54,8 @@ function HomePage() {
             <GlobeIcon />
           </Link>
         </div>
-        <h1>
-          <img className="brand-mark" src="/images/flowerlogo.png" width="804" height="937" alt="Flower Terrace" />
-        </h1>
+        <img className="brand-mark" src="/images/mark.svg" width="72" height="88" alt="" />
+        <h1 lang="en">Flower Terrace</h1>
       </header>
 
       <main>

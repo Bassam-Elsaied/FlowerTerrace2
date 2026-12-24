@@ -108,17 +108,18 @@ footer::before, footer::after {
   color: var(--gold);
 }
 
-h1 {
-  margin: 0;
-  line-height: 0;
-}
-
 .brand-mark {
   display: block;
   width: auto;
-  height: clamp(176px, 26vh, 248px);
-  margin: 0 auto;
-  border-radius: 14px;
+  height: clamp(66px, 10.5vh, 104px);
+  margin: 0 auto 10px;
+}
+
+h1 {
+  padding-inline-start: .085em;
+  font: 550 clamp(2.45rem, 4.35vw, 4rem)/1.06 var(--serif);
+  text-transform: uppercase;
+  letter-spacing: .085em;
 }
 
 main {
@@ -433,8 +434,13 @@ dialog::backdrop {
   }
 
   .brand-mark {
-    height: clamp(132px, 18vh, 156px);
-    margin-top: 14px;
+    height: clamp(58px, 8vh, 78px);
+    margin: 14px auto 8px;
+  }
+
+  h1 {
+    font-size: clamp(1.55rem, 8.1vw, 2.75rem);
+    letter-spacing: .065em;
   }
 
   .menu-heading {
