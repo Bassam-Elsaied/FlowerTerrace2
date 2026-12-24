@@ -61,9 +61,9 @@ function HomePage() {
       <main>
         <h2 className="menu-heading">{copy.heading}</h2>
         <div className="menus">
+          <MenuCard name="special" href={copy.specialHref} locale={locale} otherLocale={otherLocale} />
           <MenuCard name="cafe" href={copy.cafeHref} locale={locale} otherLocale={otherLocale} />
           <MenuCard name="restaurant" href={copy.foodHref} locale={locale} otherLocale={otherLocale} />
-          <MenuCard name="special" href={copy.specialHref} locale={locale} otherLocale={otherLocale} />
         </div>
       </main>
 
