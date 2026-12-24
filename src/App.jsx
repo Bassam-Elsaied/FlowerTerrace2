@@ -4,9 +4,10 @@ import { locales, socialLinks } from "./content";
 import { ArrowIcon, CloseIcon, FlowerIcon, GlobeIcon, QrIcon, SocialIcon } from "./icons";
 
 function MenuCard({ name, href, locale, otherLocale }) {
+  const isSpecial = name === "special";
   return (
-    <a className="menu-card" href={href}>
-      <img src={`/images/${name}.webp`} width="1280" height="960" alt="" />
+    <a className={isSpecial ? "menu-card menu-special" : "menu-card"} href={href}>
+      <img src={`/images/${name}.webp`} width={isSpecial ? 1024 : 1280} height={isSpecial ? 576 : 960} alt="" />
       <span className="menu-label">
         <span className="menu-title">{locales[locale][name]}</span>
         <span className="translation" lang={otherLocale} dir={locales[otherLocale].dir}>
@@ -53,8 +54,9 @@ function HomePage() {
             <GlobeIcon />
           </Link>
         </div>
-        <img className="brand-mark" src="/images/mark.svg" width="72" height="88" alt="" />
-        <h1 lang="en">Flower Terrace</h1>
+        <h1>
+          <img className="brand-mark" src="/images/flowerlogo.png" width="804" height="937" alt="Flower Terrace" />
+        </h1>
       </header>
 
       <main>
@@ -62,6 +64,7 @@ function HomePage() {
         <div className="menus">
           <MenuCard name="cafe" href={copy.cafeHref} locale={locale} otherLocale={otherLocale} />
           <MenuCard name="restaurant" href={copy.foodHref} locale={locale} otherLocale={otherLocale} />
+          <MenuCard name="special" href={copy.specialHref} locale={locale} otherLocale={otherLocale} />
         </div>
       </main>
 
@@ -104,9 +107,9 @@ function HomePage() {
             <CloseIcon />
           </button>
           <h2 id="qr-title">{copy.qrTitle}</h2>
-          <img src="/images/qr.jpg" alt={copy.qrAlt} width="264" height="264" />
+          <img src="/images/qr.png" alt={copy.qrAlt} width="264" height="264" />
           <p id="qr-description">{copy.qrDescription}</p>
-          <a href="https://g.page/r/CQ_XXfq0EfhhEBM/review" target="_blank" rel="noopener noreferrer">
+          <a href="https://flowerterrace2.ensmenu.com/ar" target="_blank" rel="noopener noreferrer">
             {copy.reviewLabel}
           </a>
         </div>
