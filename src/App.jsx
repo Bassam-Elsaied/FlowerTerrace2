@@ -107,9 +107,9 @@ function HomePage() {
             <CloseIcon />
           </button>
           <h2 id="qr-title">{copy.qrTitle}</h2>
-          <img src="/images/qr.png" alt={copy.qrAlt} width="264" height="264" />
+          <img src="/images/qr.jpg" alt={copy.qrAlt} width="264" height="264" />
           <p id="qr-description">{copy.qrDescription}</p>
-          <a href="https://flowerterrace2.ensmenu.com/ar" target="_blank" rel="noopener noreferrer">
+          <a href="https://g.page/r/CQ_XXfq0EfhhEBM/review" target="_blank" rel="noopener noreferrer">
             {copy.reviewLabel}
           </a>
         </div>
